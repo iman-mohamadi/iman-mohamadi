@@ -25,6 +25,7 @@ I am a **Senior Front-end Architect** and **Full-Stack Developer** based in Tehr
 Currently, I architect and maintain the frontend ecosystems for Iran's leading travel and e-commerce platforms, while building open-source design systems that empower developers.
 
 * 🛠️ **Founder of [Raya UI](https://raya-ui.com):** A professional-grade Vue/Nuxt component library.
+* ⚽ **Platform Creator:** Developed **[Tricup](http://tricup.ir/)**, a full-stack football prediction and match highlight platform (Next.js, Node.js).
 * 📦 **Product Creator:** Developed **[TinyHub](https://tinyhub.ir)**, a high-performance utility suite (Next.js, Node.js, Drizzle ORM).
 * 📐 **3D Specialist:** Architected complex WebGL configurators for real-time furniture customization.
 
@@ -36,7 +37,7 @@ Currently, I architect and maintain the frontend ecosystems for Iran's leading t
 `Vue 3` `Nuxt 3/4` `Next.js` `Three.js` `GSAP` `TailwindCSS` `TypeScript`
 
 ### Backend & Database
-`Node.js` `Express` `PostgreSQL` `Drizzle ORM` `REST APIs`
+`Node.js` `Express` `PostgreSQL` `Redis` `Drizzle ORM` `REST APIs`
 
 ### Tools & DevOps
 `Vite` `Git` `Arch Linux` `Docker` `Vercel`
@@ -49,6 +50,7 @@ I specialize in "Sole Developer" roles for large-scale platforms, handling every
 
 | Project | Role | Highlights |
 |:---|:---|:---|
+| **[Tricup](http://tricup.ir/)** | **Founder / Full-Stack** | Developed a comprehensive football platform featuring a prediction engine, automated point/ranking systems, user comment moderation, and real-time tournament data synchronization via custom APIs. |
 | **[Woodcoder](https://woodcoder.com)** | **Lead Developer** | Engineered a complex **3D configurator** for furniture (bookcases, tables). Managed real-time mesh manipulation and dynamic pricing logic. |
 | **[Hotelyar](https://hotelyar.com)** | **Senior Architect** | Leading the frontend for the nation's top hotel booking system. Built high-concurrency search interfaces and custom **B2B Admin Panels**. |
 | **[Bootimar](https://bootimar.com)** | **Senior Developer** | Developed the flight booking engine and comprehensive internal management systems/dashboards. |

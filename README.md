@@ -78,6 +78,7 @@ I thrive in leading "Sole Developer" and architectural roles for high-scale e-co
 | :--- | :--- | :--- |
 | **[Tricup](https://tricup.ir/)** | **Founder / Full-Stack**<br/>`Next.js` `AI` `Tailwind` | Comprehensive football prediction & match analysis platform covering major global leagues, featuring automated gamification, live stats, and bracket tracking. |
 | **[Rizo Web](https://rizo.top)** | **Lead Engineer**<br/>`Next.js` `TypeScript` `RSC` | High-performance web platform utilizing modern React Server Components and Next.js optimization strategies for SEO and speed mastery. |
+| **[Tools Rizo](https://tools.rizo.top)** | **Founder / Developer**<br/>`Next.js` `React` `TypeScript` | Modern developer utility platform providing fast browser-based tools for JSON formatting, data transformation, text processing, and everyday development workflows. |
 | **[TinyHub](https://tinyhub.ir)** | **Founder / Developer**<br/>`Next.js` `Node.js` `PGSQL` | Developer productivity suite offering lightweight browser utilities including real-time JSON formatters, syntax tools, and clipboard helpers. |
 
 ---

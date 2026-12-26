@@ -1,4 +1,3 @@
-&#x20;\<div align="center">
 
 # ⚡ IMAN MOHAMMADI
 
@@ -6,14 +5,10 @@
 
 **9+ Years of Engineering Experience | Scalable Web Applications | Advanced UI Systems | WebGL & AI-Assisted Development**
 
-\<p>
-&#x20; \<a href="[https://iman-mhmdi.ir/](https://iman-mhmdi.ir/)">\<img src="[https://img.shields.io/badge/🌐\_Portfolio-iman--mhmdi.ir-0ea5e9?style=for-the-badge](https://img.shields.io/badge/🌐_Portfolio-iman--mhmdi.ir-0ea5e9?style=for-the-badge)" />\</a>
-&#x20; \<a href="[https://www.linkedin.com/in/iman-mohammadiii/](https://www.linkedin.com/in/iman-mohammadiii/)">\<img src="[https://img.shields.io/badge/💼\_LinkedIn-Connect-0284c7?style=for-the-badge](https://img.shields.io/badge/💼_LinkedIn-Connect-0284c7?style=for-the-badge)" />\</a>
-&#x20; \<a href="mailto\:im.enzo.021\@gmail.com">\<img src="[https://img.shields.io/badge/✉️\_Email-Contact-111827?style=for-the-badge](https://img.shields.io/badge/✉️_Email-Contact-111827?style=for-the-badge)" />\</a>
-&#x20; \<a href="[https://raya-ui.com](https://raya-ui.com)">\<img src="[https://img.shields.io/badge/⚡\_Raya_UI-Creator-6366f1?style=for-the-badge](https://img.shields.io/badge/⚡_Raya_UI-Creator-6366f1?style=for-the-badge)" />\</a>
-\</p>
-
-\</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-iman--mhmdi.ir-0ea5e9?style=for-the-badge)](https://iman-mhmdi.ir/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0284c7?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/iman-mohammadiii/)
+[![Email](https://img.shields.io/badge/Email-Contact-111827?style=for-the-badge&logo=gmail)](mailto:im.enzo.021@gmail.com)
+[![Raya UI](https://img.shields.io/badge/Raya_UI-Creator-6366f1?style=for-the-badge)](https://raya-ui.com)
 
 ---
 
@@ -63,52 +58,52 @@ My approach is to use AI as an engineering multiplier while maintaining control 
 
 ### 🔹 Frontend — Vue.js & Nuxt.js
 
-
-
-
-
-\
-
+![Vue.js](https://img.shields.io/badge/Vue.js_3-0c253f?style=for-the-badge&logo=vuedotjs&logoColor=38bdf8)
+![Nuxt.js](https://img.shields.io/badge/Nuxt_3%2F4-0c253f?style=for-the-badge&logo=nuxtdotjs&logoColor=38bdf8)
+![Pinia](https://img.shields.io/badge/Pinia-0c253f?style=for-the-badge&logo=pinia&logoColor=38bdf8)
+![Raya UI](https://img.shields.io/badge/Raya_UI_Creator-0284c7?style=for-the-badge)
+![Vuetify](https://img.shields.io/badge/Vuetify-0f172a?style=for-the-badge&logo=vuetify&logoColor=38bdf8)
+![Inertia.js](https://img.shields.io/badge/Inertia.js-0f172a?style=for-the-badge&logo=inertia&logoColor=94a3b8)
 
 ### 🔹 Frontend — React.js & Next.js
 
-
-
-
-\
-
+![React](https://img.shields.io/badge/React.js-1e1b4b?style=for-the-badge&logo=react&logoColor=a5b4fc)
+![Next.js](https://img.shields.io/badge/Next.js-1e1b4b?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-1e1b4b?style=for-the-badge&logo=typescript&logoColor=a5b4fc)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-1e1b4b?style=for-the-badge&logo=redux&logoColor=a5b4fc)
+![React Server Components](https://img.shields.io/badge/React_Server_Components-4f46e5?style=for-the-badge)
 
 ### 🔹 Backend & Database Engineering
 
-
-
-
-
-\
-
+![Node.js](https://img.shields.io/badge/Node.js-070b12?style=for-the-badge&logo=nodedotjs&logoColor=22c55e)
+![Express.js](https://img.shields.io/badge/Express.js-070b12?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-070b12?style=for-the-badge&logo=postgresql&logoColor=38bdf8)
+![Redis](https://img.shields.io/badge/Redis-070b12?style=for-the-badge&logo=redis&logoColor=ef4444)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-070b12?style=for-the-badge&logo=drizzle&logoColor=e2e8f0)
+![REST APIs](https://img.shields.io/badge/REST_APIs-070b12?style=for-the-badge)
 
 ### 🔹 AI & Intelligent Development
 
-
-
-
-\
-
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-312e81?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLM_Workflows-312e81?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Coding_Agents-312e81?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-312e81?style=for-the-badge)
+![Agentic Workflows](https://img.shields.io/badge/Agentic_Development-312e81?style=for-the-badge)
 
 ### 🔹 3D Web, Creative Development & Styling
 
-
-
-
-\
-
+![Three.js](https://img.shields.io/badge/Three.js-111827?style=for-the-badge&logo=three.js&logoColor=white)
+![WebGL](https://img.shields.io/badge/WebGL-111827?style=for-the-badge&logo=webgl&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP_Animations-111827?style=for-the-badge&logo=greensock&logoColor=38bdf8)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111827?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8)
+![SCSS](https://img.shields.io/badge/SCSS-111827?style=for-the-badge&logo=sass&logoColor=f43f5e)
 
 ### 🔹 DevOps & Development Tools
 
-
-
-\
-
+![Docker](https://img.shields.io/badge/Docker-070b12?style=for-the-badge&logo=docker&logoColor=0ea5e9)
+![Git](https://img.shields.io/badge/Git-070b12?style=for-the-badge&logo=git&logoColor=f97316)
+![Linux](https://img.shields.io/badge/Linux-070b12?style=for-the-badge&logo=linux&logoColor=white)
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-070b12?style=for-the-badge&logo=archlinux&logoColor=0ea5e9)
 
 ---
 
@@ -116,24 +111,24 @@ My approach is to use AI as an engineering multiplier while maintaining control 
 
 ### 🟦 Vue.js & Nuxt.js Ecosystem
 
-| Project                                  | Role / Stack                                         | Overview                                                                                                                                           |
-| :--------------------------------------- | :--------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Raya UI](https://raya-ui.com)           | **Creator / Maintainer** · `Vue 3` `Nuxt` `Tailwind` | A modern UI component library built for the Vue ecosystem, focusing on customization, accessibility, developer experience, and design consistency. |
-| [Hotelyar](https://hotelyar.com)         | **Senior Developer** · `Nuxt` `SSR` `Tailwind`       | Enterprise hotel booking platform featuring advanced search, reservation workflows, and B2B management systems.                                    |
-| [Woodcoder](https://woodcoder.com)       | **Lead 3D Engineer** · `Vue 3` `Three.js` `WebGL`    | Advanced 3D furniture configurator featuring real-time parametric modeling, interactive mesh manipulation, and dynamic material rendering.         |
-| [Bootimar](https://bootimar.com)         | **Senior Frontend Developer** · `Vue` `Nuxt`         | Flight reservation platform and enterprise management systems.                                                                                     |
-| [Weather Rizo](https://weather.rizo.top) | **Full-Stack Developer** · `Nuxt` `APIs`             | Modern weather application with dynamic forecasts and performance-oriented rendering.                                                              |
-| [Car](https://car.iman-mhmdi.ir/)        | **Developer** · `Web Application`                    | Independent web project.                                                                                                                           |
-| [Spidy](https://spidy.iman-mhmdi.ir/)    | **Developer** · `Web Application`                    | Independent web project.                                                                                                                           |
+| Project | Role / Stack | Overview |
+|:---|:---|:---|
+| [Raya UI](https://raya-ui.com) | **Creator / Maintainer** · `Vue 3` `Nuxt` `Tailwind` | A modern UI component library built for the Vue ecosystem, focusing on customization, accessibility, developer experience, and design consistency. |
+| [Hotelyar](https://hotelyar.com) | **Senior Developer** · `Nuxt` `SSR` `Tailwind` | Enterprise hotel booking platform featuring advanced search, reservation workflows, and B2B management systems. |
+| [Woodcoder](https://woodcoder.com) | **Lead 3D Engineer** · `Vue 3` `Three.js` `WebGL` | Advanced 3D furniture configurator featuring real-time parametric modeling, interactive mesh manipulation, and dynamic material rendering. |
+| [Bootimar](https://bootimar.com) | **Senior Frontend Developer** · `Vue` `Nuxt` | Flight reservation platform and enterprise management systems. |
+| [Weather Rizo](https://weather.rizo.top) | **Full-Stack Developer** · `Nuxt` `APIs` | Modern weather application with dynamic forecasts and performance-oriented rendering. |
+| [Car](https://car.iman-mhmdi.ir/) | **Developer** · `Web Application` | Independent web project. |
+| [Spidy](https://spidy.iman-mhmdi.ir/) | **Developer** · `Web Application` | Independent web project. |
 
 ### 🟪 React.js & Next.js Ecosystem
 
-| Project                              | Role / Stack                                                   | Overview                                                                                                                       |
-| :----------------------------------- | :------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------- |
-| [Tricup](https://tricup.ir/)         | **Founder / Full-Stack Developer** · `Next.js` `AI` `Tailwind` | Football prediction and match analysis platform featuring gamification, live statistics, and tournament tracking.              |
-| [Rizo](https://rizo.top)             | **Lead Engineer** · `Next.js` `TypeScript` `RSC`               | High-performance web platform leveraging modern React Server Components, SEO architecture, and Next.js optimization.           |
-| [Tools Rizo](https://tools.rizo.top) | **Founder / Developer** · `Next.js` `React` `TypeScript`       | Developer utility platform providing browser-based tools for JSON formatting, data transformation, and productivity workflows. |
-| [TinyHub](https://tinyhub.ir)        | **Founder / Developer** · `Next.js` `Node.js` `PostgreSQL`     | Developer productivity suite featuring lightweight utilities, JSON formatting, syntax tools, and clipboard helpers.            |
+| Project | Role / Stack | Overview |
+|:---|:---|:---|
+| [Tricup](https://tricup.ir/) | **Founder / Full-Stack Developer** · `Next.js` `AI` `Tailwind` | Football prediction and match analysis platform featuring gamification, live statistics, and tournament tracking. |
+| [Rizo](https://rizo.top) | **Lead Engineer** · `Next.js` `TypeScript` `RSC` | High-performance web platform leveraging modern React Server Components, SEO architecture, and Next.js optimization. |
+| [Tools Rizo](https://tools.rizo.top) | **Founder / Developer** · `Next.js` `React` `TypeScript` | Developer utility platform providing browser-based tools for JSON formatting, data transformation, and productivity workflows. |
+| [TinyHub](https://tinyhub.ir) | **Founder / Developer** · `Next.js` `Node.js` `PostgreSQL` | Developer productivity suite featuring lightweight utilities, JSON formatting, syntax tools, and clipboard helpers. |
 
 ---
 
@@ -151,17 +146,17 @@ My approach is to use AI as an engineering multiplier while maintaining control 
 
 ## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=iman-mohamadi&show_icons=true&title_color=38bdf8&icon_color=0ea5e9&text_color=cbd5e1&bg_color=0D1117&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=iman-mohamadi\&show_icons=true\&title_color=38bdf8\&icon_color=0ea5e9\&text_color=cbd5e1\&bg_color=0D1117\&hide_border=true\&count_private=true)" height="165" alt="Iman's GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=iman-mohamadi&show_icons=true&title_color=38bdf8&icon_color=0ea5e9&text_color=cbd5e1&bg_color=0D1117&hide_border=true&count_private=true" height="165" alt="Iman's GitHub Stats" />
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=iman-mohamadi&layout=compact&title_color=818cf8&text_color=cbd5e1&bg_color=0D1117&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=iman-mohamadi\&layout=compact\&title_color=818cf8\&text_color=cbd5e1\&bg_color=0D1117\&hide_border=true)" height="165" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iman-mohamadi&layout=compact&title_color=818cf8&text_color=cbd5e1&bg_color=0D1117&hide_border=true" height="165" alt="Top Languages" />
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### ⚡ Let's Build Something Extraordinary
 
@@ -169,6 +164,6 @@ My approach is to use AI as an engineering multiplier while maintaining control 
 
 Open to challenging engineering opportunities, technical leadership, architectural consulting, and ambitious product collaborations.
 
-\<p>   \<a href="[https://iman-mhmdi.ir](https://iman-mhmdi.ir)">\<b>Portfolio\</b>\</a> •   \<a href="[https://www.linkedin.com/in/iman-mohammadiii/](https://www.linkedin.com/in/iman-mohammadiii/)">\<b>LinkedIn\</b>\</a> •   \<a href="mailto\:im.enzo.021\@gmail.com">\<b>Email\</b>\</a> \</p>
+[Portfolio](https://iman-mhmdi.ir) • [LinkedIn](https://www.linkedin.com/in/iman-mohammadiii/) • [Email](mailto:im.enzo.021@gmail.com)
 
-\</div>
+</div>
